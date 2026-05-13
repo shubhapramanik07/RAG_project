@@ -1,0 +1,52 @@
+# Requirements for a Retrieval-Augmented Generation (RAG) app using Mistral API
+# Add the official Mistral Python SDK if available (example: mistral-client or mistralai)
+
+fastapi
+uvicorn[standard]
+httpx
+aiohttp
+requests
+python-dotenv
+pydantic
+transformers
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+tqdm
+chromadb
+langchain
+langchain-community
+langchain-mistralai
+redis
+
+# Optional: if you plan to use a hosted vector DB instead of FAISS locally
+# - Add milvus, weaviate-client, or pinecone as needed
+python-dotenv
+huggingface_hub
+langchain-huggingface
+
+
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-mistralai
+chromadb
+sentence-transformers
+pypdf
+python-dotenv
+
+# requirements.txt
+
+streamlit>=1.35.0
+langchain>=0.2.0
+pypdf>=4.2.0
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+openai>=1.30.0
+python-dotenv>=1.0.1
+tiktoken>=0.7.0
+numpy>=1.26.0
+pandas>=2.2.2
